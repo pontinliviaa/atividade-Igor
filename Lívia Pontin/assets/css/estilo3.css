@@ -1,0 +1,44 @@
+
+*{  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    padding: 50px;
+}
+.crepusculo{
+    display: flex;
+    gap: 5%;
+}
+.crepusculo img{
+    max-width: 544px;
+    max-height: 417px;
+}
+.crepusculo p{
+    max-width: 700px;
+    font-size: 36px;
+}
+.lua{
+    margin-top: 45px;
+    display: flex;
+    justify-content: center;
+    gap: 10%;
+}
+.saga{
+    color: white;
+    background-color: #aca2fd;
+    font-size: 36px;
+    padding-top: 20px;
+    padding-bottom: 194px;
+    padding-left: 89px;
+    padding-right: 89px;
+}
+.eclipse{
+    color: white;
+    background-color: #94d4ff;
+    font-size: 36px;
+    padding-top: 20px;
+    padding-bottom: 194px;
+    padding-left: 158px;
+    padding-right: 20px;
+}

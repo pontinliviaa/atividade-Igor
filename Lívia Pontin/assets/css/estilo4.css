@@ -1,0 +1,45 @@
+
+*{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    padding: 30px;
+}
+.crepusculo{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.saga{
+    color: rgb(255, 255, 255);
+    background-color: #95c4f0;
+    font-size: 36px;
+    padding: 55px 315px;
+    border: 5px solid rgb(142, 138, 250); 
+    margin-bottom: 65px;
+}
+.eclipse{
+    color: white;
+    letter-spacing: 28.5%;
+    background-color: #daa2fd;
+    font-size: 36px;
+    padding: 55px 259px;
+    border: 5px solid rgb(146, 169, 244);
+    margin-bottom: 65px;
+}
+.lua{
+    color: white;
+    background-repeat: no-repeat;
+    background-image: url(../img/crepusculo.jpg);
+    background-position: center;
+    background-size: cover;
+    font-size: 36px;
+    font-weight: bolder;
+    padding: 55px 315px;
+    border: 5px solid rgb(134, 225, 248); 
+    border-radius: 96px;
+    margin-bottom: 65px;
+}
