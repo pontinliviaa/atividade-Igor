@@ -1,0 +1,44 @@
+*{  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 0px;
+    padding: 0px;
+}
+.banner {
+    height: 300px;
+    background-image: url("../img/crepusculo.jpg");
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.faixa-vermelha {
+    background: red;
+    padding: 20px 60px;
+    font-size: 24px;
+}
+
+.linha-textos {
+    display: flex;
+    justify-content: space-around;
+    margin: 40px 0;
+    font-size: 22px;
+}
+
+.t1 { color: red; }
+
+.t2 {
+    color: blue;
+    font-style: italic;
+    font-weight: bold;
+}
+
+.t3 { color: black; }
+
+.paragrafo {
+    width: 70%;
+    margin: 0 auto;
+    font-size: 18px;
+    line-height: 1.6;
+}

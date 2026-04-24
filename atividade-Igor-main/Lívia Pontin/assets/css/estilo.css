@@ -1,0 +1,29 @@
+*{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 0px;
+    padding: 0px;
+}
+h2{
+    padding: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(195, 141, 234);
+    color: white;
+}
+div{
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+p{
+    max-width: 70%;
+    font-size: 1.3em;
+    padding-top: 30px;
+    padding-left: 55px;
+}
+div img{
+    width: 600px;
+    margin: 40px 40px ;
+} 

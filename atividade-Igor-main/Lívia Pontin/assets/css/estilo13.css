@@ -1,0 +1,27 @@
+*{  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 0px;
+    padding: 0px;
+}
+h1 {
+    color: red;
+    font-size: 60px;
+    margin-top: 40px;
+    text-align: center;
+}
+.linha {
+    width: 90%;
+    height: 5px;
+    background-color: red;
+    margin: 20px auto 40px auto;
+}
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 0 50px 50px;
+}
+.galeria img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}

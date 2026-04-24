@@ -1,0 +1,30 @@
+*{  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 0px;
+    padding: 0px;
+}
+h1 {
+    color: red;
+    font-size: 60px;
+    margin: 40px 0;
+    text-align: center;
+}
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 0 40px 40px;
+}
+.imagem-grande img {
+    width: 700px;
+    max-width: 100%;
+    height: auto;
+}
+.coluna {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.coluna img {
+    width: 200px;
+    height: auto;
+}
